@@ -1,0 +1,37 @@
+{
+  "id": "6c2c1b62-4c9d-4d2a-960e-4b9f1e8d2b5a",
+  "subtopic_id": "3f4b0b3a-62a1-4a50-8e53-fbbdbd3dbbb7",
+  "qtype": "similar_choice",
+  "difficulty": 4,
+  "status": "approved",
+  "content": {
+    "prompt": "Qual alternativa descreve corretamente a principal função do ribossomo?",
+    "options": [
+      {
+        "label": "A",
+        "text": "Ribossomos realizam a síntese de proteínas a partir da tradução do RNAm."
+      },
+      {
+        "label": "B",
+        "text": "Ribossomos realizam a síntese de lipídios a partir da tradução do RNAm."
+      }
+    ],
+    "ui": {
+      "shuffle_options": false
+    }
+  },
+  "answer_key": {
+    "correct_option_label": "A"
+  },
+  "rationale": "Ribossomos estão ligados à tradução do RNAm para formar proteínas; síntese de lipídios está associada principalmente ao retículo endoplasmático liso.",
+  "sources": [
+    {
+      "source_id": "bio_notes_v1#ribossomo",
+      "title": "Resumo de Biologia (curado)",
+      "excerpt": "Ribossomos: síntese proteica (tradução)."
+    }
+  ],
+  "version": 1,
+  "created_at": "2026-01-24T12:00:00Z",
+  "updated_at": "2026-01-24T12:00:00Z"
+}

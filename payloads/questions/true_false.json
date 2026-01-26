@@ -1,0 +1,33 @@
+{
+  "id": "b0d749cc-3b5d-4d0d-8ef5-8b6a6f2f3bd7",
+  "subtopic_id": "3f4b0b3a-62a1-4a50-8e53-fbbdbd3dbbb7",
+  "qtype": "true_false",
+  "difficulty": 3,
+  "status": "approved",
+  "content": {
+    "stimulus": "Considere as afirmações abaixo sobre ribossomos.",
+    "statements": [
+      "Ribossomos participam da síntese de proteínas.",
+      "Ribossomos são organelas membranosas.",
+      "Ribossomos podem estar livres no citosol ou associados ao retículo endoplasmático rugoso.",
+      "Ribossomos realizam fotossíntese."
+    ],
+    "ui": {
+      "randomize_statements": false
+    }
+  },
+  "answer_key": {
+    "truth_values": [true, false, true, false]
+  },
+  "rationale": "Ribossomos não possuem membrana e atuam na tradução do RNAm; podem estar livres ou ligados ao RER. Fotossíntese ocorre em cloroplastos.",
+  "sources": [
+    {
+      "source_id": "bio_notes_v1#ribossomo",
+      "title": "Resumo de Biologia (curado)",
+      "excerpt": "Ribossomos não são membranosos e podem estar livres no citosol ou aderidos ao RER."
+    }
+  ],
+  "version": 1,
+  "created_at": "2026-01-24T12:00:00Z",
+  "updated_at": "2026-01-24T12:00:00Z"
+}

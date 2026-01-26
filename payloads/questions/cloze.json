@@ -1,0 +1,33 @@
+{
+  "id": "1b8c0b1a-1e78-44d9-9a1a-1e0fef4bdb80",
+  "subtopic_id": "3f4b0b3a-62a1-4a50-8e53-fbbdbd3dbbb7",
+  "qtype": "cloze",
+  "difficulty": 2,
+  "status": "approved",
+  "content": {
+    "prompt": "A função do ribossomo é ____.",
+    "choices": [
+      "síntese de proteínas",
+      "armazenamento de lipídios",
+      "digestão intracelular"
+    ],
+    "ui": {
+      "mode": "single_blank",
+      "shuffle_choices": true
+    }
+  },
+  "answer_key": {
+    "correct_choice_index": 0
+  },
+  "rationale": "Ribossomos realizam a tradução do RNAm, formando cadeias polipeptídicas (proteínas).",
+  "sources": [
+    {
+      "source_id": "bio_notes_v1#ribossomo",
+      "title": "Resumo de Biologia (curado)",
+      "excerpt": "Ribossomos são responsáveis pela síntese proteica por meio da tradução do RNAm."
+    }
+  ],
+  "version": 1,
+  "created_at": "2026-01-24T12:00:00Z",
+  "updated_at": "2026-01-24T12:00:00Z"
+}

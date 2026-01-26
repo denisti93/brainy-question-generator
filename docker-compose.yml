@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: brainy-postgres
+    environment:
+      POSTGRES_USER: brainy
+      POSTGRES_PASSWORD: brainy
+      POSTGRES_DB: brainy_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - brainy_pgdata:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+
+volumes:
+  brainy_pgdata:

@@ -1,0 +1,43 @@
+{
+  "id": "a9c0f5a7-fb1f-45c1-a7b0-580f590d6a58",
+  "subtopic_id": "3f4b0b3a-62a1-4a50-8e53-fbbdbd3dbbb7",
+  "qtype": "free_response",
+  "difficulty": 3,
+  "status": "approved",
+  "content": {
+    "prompt": "Explique, com suas palavras, por que ribossomos são essenciais para o funcionamento das células.",
+    "ui": {
+      "expected_length": "2-5 sentences",
+      "allow_bullets": true
+    }
+  },
+  "answer_key": {
+    "rubric": {
+      "must_include_ideas": [
+        "ribossomos produzem proteínas",
+        "proteínas são necessárias para estrutura e funções celulares (enzimas, transporte, etc.)"
+      ],
+      "common_mistakes": [
+        "dizer que ribossomos são membranosos",
+        "confundir ribossomo com mitocôndria/cloroplasto"
+      ],
+      "scoring": {
+        "0": "Não relaciona ribossomos com produção de proteínas.",
+        "1": "Menciona proteínas, mas de forma vaga ou incompleta.",
+        "2": "Explica que ribossomos produzem proteínas e cita pelo menos uma função das proteínas.",
+        "3": "Explicação clara, completa e sem erros conceituais."
+      }
+    }
+  },
+  "rationale": "A avaliação usa uma rubrica: foco em produção de proteínas e papel das proteínas nas funções celulares.",
+  "sources": [
+    {
+      "source_id": "bio_notes_v1#ribossomo",
+      "title": "Resumo de Biologia (curado)",
+      "excerpt": "Ribossomos sintetizam proteínas, fundamentais para enzimas, estrutura, transporte e comunicação celular."
+    }
+  ],
+  "version": 1,
+  "created_at": "2026-01-24T12:00:00Z",
+  "updated_at": "2026-01-24T12:00:00Z"
+}

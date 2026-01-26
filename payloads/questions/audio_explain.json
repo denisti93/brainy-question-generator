@@ -1,0 +1,47 @@
+{
+  "id": "d0a5b3b4-5e59-4cdb-9a27-6f7d2b8f7b31",
+  "subtopic_id": "3f4b0b3a-62a1-4a50-8e53-fbbdbd3dbbb7",
+  "qtype": "audio_explain",
+  "difficulty": 4,
+  "status": "approved",
+  "content": {
+    "prompt": "Explique para um leigo o que é um ribossomo e por que ele é importante.",
+    "ui": {
+      "input_mode": "audio",
+      "target_duration_seconds": 25,
+      "tips_to_user": [
+        "Use uma linguagem simples",
+        "Dê um exemplo do dia a dia, se quiser"
+      ]
+    }
+  },
+  "answer_key": {
+    "rubric": {
+      "must_include_ideas": [
+        "ribossomo é como uma 'fábrica' que produz proteínas",
+        "proteínas fazem tarefas essenciais (enzimas, estrutura, transporte)"
+      ],
+      "clarity_requirements": [
+        "evitar jargões ou explicar jargões",
+        "usar analogia simples (opcional)"
+      ],
+      "scoring": {
+        "0": "Explicação confusa ou errada.",
+        "1": "Acerta parcialmente, mas com pouca clareza.",
+        "2": "Acerta e é entendível para leigo, com exemplos simples.",
+        "3": "Muito clara, completa, e bem didática."
+      }
+    }
+  },
+  "rationale": "A IA avalia se a explicação inclui as ideias mínimas e se está clara para um leigo.",
+  "sources": [
+    {
+      "source_id": "bio_notes_v1#ribossomo",
+      "title": "Resumo de Biologia (curado)",
+      "excerpt": "Ribossomos sintetizam proteínas; proteínas são essenciais para múltiplas funções celulares."
+    }
+  ],
+  "version": 1,
+  "created_at": "2026-01-24T12:00:00Z",
+  "updated_at": "2026-01-24T12:00:00Z"
+}
